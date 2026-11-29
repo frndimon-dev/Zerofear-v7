@@ -367,27 +367,50 @@ export const waLink = (text: string) =>
 
 export const formatINR = (n: number) => '₹' + n.toLocaleString('en-IN');
 
-// Offer shown in the floating offer tab (bottom corner). It hides itself after `to` (India date),
-// so an old offer never stays on the site. Set `offer` to null when there is none.
-export const offer = {
-  id: 'monthend-2026-11',
-  title: 'Month End Offer',
-  line: 'Flat ₹1000 off on scooty & bike training',
-  oldPrice: '₹4000',
-  newPrice: '₹3000',
-  save: '₹1000',
-  from: '2026-11-25',
-  to: '2026-11-30', // last day of the offer (inclusive); owner 25 Nov: month-end offer till 30 November
-  untilText: '30 November',
-  // Full poster (1080×1350) for WhatsApp / social: /images/offers/zerofear-monthend-nov2026.jpg
-  image: '/images/trainers-walk-alongside.webp',
-  imageAlt: 'Zero Fear trainers walking beside a learner on a scooty',
-  poster: '/images/offers/zerofear-monthend-nov2026-720.jpg',
-  posterAlt: 'Zero Fear Month End Offer: flat ₹1000 off on scooty and bike training, ₹4000 now ₹3000, valid till 30th November',
-} as {
+// Offers shown in the floating offer tab (bottom corner). Each one shows only between `from` and `to`
+// (India date, checked in the visitor's browser, so no rebuild is needed when an offer starts or ends).
+// The first offer whose dates include today is shown; after the last `to` nothing shows.
+// Same offer as Seekho 2 Wheeler (owner rule); offers never go on stories.
+export type Offer = {
   id: string; title: string; line: string; oldPrice: string; newPrice: string; save: string;
   from: string; to: string; untilText: string; image: string; imageAlt: string; poster: string; posterAlt: string;
-} | null;
+};
+export const offers: Offer[] = [
+  {
+    id: 'monthend-2026-11',
+    title: 'Month End Offer',
+    line: 'Flat ₹1000 off on scooty & bike training',
+    oldPrice: '₹4000',
+    newPrice: '₹3000',
+    save: '₹1000',
+    from: '2026-11-25',
+    to: '2026-11-30', // last day of the offer (inclusive); owner 25 Nov: month-end offer till 30 November
+    untilText: '30 November',
+    // Full poster (1080×1350) for WhatsApp / social: /images/offers/zerofear-monthend-nov2026.jpg
+    image: '/images/trainers-walk-alongside.webp',
+    imageAlt: 'Zero Fear trainers walking beside a learner on a scooty',
+    poster: '/images/offers/zerofear-monthend-nov2026-720.jpg',
+    posterAlt: 'Zero Fear Month End Offer: flat ₹1000 off on scooty and bike training, ₹4000 now ₹3000, valid till 30th November',
+  },
+  {
+    id: 'newmonth-2026-12',
+    title: 'New Month Offer',
+    line: 'Flat ₹1000 off on scooty & bike training',
+    oldPrice: '₹4000',
+    newPrice: '₹3000',
+    save: '₹1000',
+    from: '2026-12-01',
+    to: '2026-12-05', // owner approved 29 Nov: New Month Offer 1-5 December
+    untilText: '5 December',
+    // Full poster (1080×1350) for WhatsApp / social: /images/offers/zerofear-newmonth-dec2026.jpg
+    image: '/images/trainers-walk-alongside.webp',
+    imageAlt: 'Zero Fear trainers walking beside a learner on a scooty',
+    poster: '/images/offers/zerofear-newmonth-dec2026-720.jpg',
+    posterAlt: 'Zero Fear New Month Offer: flat ₹1000 off on scooty and bike training, ₹4000 now ₹3000, valid 1st to 5th December',
+  },
+];
+// Kept for older imports: the first configured offer (the tab itself uses `offers`).
+export const offer: Offer | null = offers[0] ?? null;
 
 // Google Ads conversion tracking. Leave googleAdsId empty to load nothing.
 // Fill these from Google Ads → Goals → Conversions (tag "AW-XXXXXXXXX" and each action's label).
