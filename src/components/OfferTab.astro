@@ -1,33 +1,34 @@
 ---
 // Floating offer tab: a small pill in the corner that opens an offer card.
-// Shown only between offer.from and offer.to (checked in the browser by India date), never on booking/admin pages.
-import { offer, site, waLink } from '../data/site';
+// One tab per configured offer is rendered (hidden); the browser shows only the first whose dates include
+// today (India date), so offers switch on and off by themselves without a rebuild. Never on booking/admin pages.
+import { offers, site, waLink } from '../data/site';
 const path = Astro.url.pathname;
-const show = !!offer && !path.startsWith('/book') && !path.startsWith('/admin');
-const wa = offer ? waLink(`Hi Zero Fear, I want the ${offer.title} (${offer.newPrice} instead of ${offer.oldPrice}). Please share the details.`) : '';
+const show = offers.length > 0 && !path.startsWith('/book') && !path.startsWith('/admin');
+const waFor = (o: (typeof offers)[number]) => waLink(`Hi Zero Fear, I want the ${o.title} (${o.newPrice} instead of ${o.oldPrice}). Please share the details.`);
 ---
-{show && offer && (
+{show && offers.map((offer) => (
   <div class="offer-tab" data-offer={offer.id} data-from={offer.from} data-to={offer.to} hidden>
-    <button class="offer-pill" type="button" aria-haspopup="dialog" aria-controls="offer-card" aria-expanded="false">
+    <button class="offer-pill" type="button" aria-haspopup="dialog" aria-controls={`offer-card-${offer.id}`} aria-expanded="false">
       <span class="offer-dot" aria-hidden="true"></span>
       <span class="offer-pill-text"><strong>{offer.title}</strong><span>Save {offer.save} · till {offer.untilText}</span></span><span class="offer-pill-short">{offer.save} off</span>
       <svg class="offer-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14l5-5 5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </button>
     <button class="offer-hide" type="button" aria-label="Hide offer">×</button>
 
-    <div class="offer-card" id="offer-card" role="dialog" aria-modal="false" aria-labelledby="offer-title" hidden>
+    <div class="offer-card" id={`offer-card-${offer.id}`} role="dialog" aria-modal="false" aria-labelledby={`offer-title-${offer.id}`} hidden>
       <button class="offer-close" type="button" aria-label="Close">×</button>
-      <img class="offer-poster" src={offer.poster} alt={offer.posterAlt} width="720" height="900" decoding="async" />
+      <img class="offer-poster" src={offer.poster} alt={offer.posterAlt} width="720" height="900" decoding="async" loading="lazy" />
       <div class="offer-body">
-        <h2 id="offer-title" class="sr-only">{offer.title}: {offer.line}, {offer.oldPrice} now {offer.newPrice}, till {offer.untilText}</h2>
+        <h2 id={`offer-title-${offer.id}`} class="sr-only">{offer.title}: {offer.line}, {offer.oldPrice} now {offer.newPrice}, till {offer.untilText}</h2>
         <div class="offer-actions">
-          <a class="btn btn--primary" href={wa} target="_blank" rel="noopener">Claim on WhatsApp</a>
+          <a class="btn btn--primary" href={waFor(offer)} target="_blank" rel="noopener">Claim on WhatsApp</a>
           <a class="btn btn--outline" href={`tel:${site.phone.tel}`}>Call {site.phone.display}</a>
         </div>
       </div>
     </div>
   </div>
-)}
+))}
 
 <style>
   .offer-tab { position: fixed; left: 20px; bottom: 20px; z-index: 70; font-family: var(--font); }
@@ -92,12 +93,15 @@ const wa = offer ? waLink(`Hi Zero Fear, I want the ${offer.title} (${offer.newP
 </style>
 
 <script>
-  const root = document.querySelector<HTMLElement>('.offer-tab');
+  const today = new Date(Date.now() + 330 * 60_000).toISOString().slice(0, 10); // India date
+  const isLive = (el: HTMLElement) => (!el.dataset.from || el.dataset.from <= today) && (!el.dataset.to || today <= el.dataset.to);
+  const tabs = Array.from(document.querySelectorAll<HTMLElement>('.offer-tab'));
+  const root = tabs.find(isLive) ?? null;
+  tabs.forEach((el) => { if (el !== root) el.remove(); }); // only the running offer stays in the page
   if (root) {
     const id = root.dataset.offer ?? '';
-    const today = new Date(Date.now() + 330 * 60_000).toISOString().slice(0, 10); // India date
     const store = (k: string, v?: string) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch { /* private mode */ } return null; };
-    const live = (!root.dataset.from || root.dataset.from <= today) && (!root.dataset.to || today <= root.dataset.to);
+    const live = true;
     const hiddenUntil = store(`offer-hidden:${id}`);
     if (live && !(hiddenUntil && hiddenUntil >= today)) {
       const pill = root.querySelector<HTMLButtonElement>('.offer-pill')!;
