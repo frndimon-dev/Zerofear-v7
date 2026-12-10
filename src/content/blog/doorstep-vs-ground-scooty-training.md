@@ -18,7 +18,7 @@ Zero Fear offers both. Ground classes happen near our centre, a short walk from 
 
 | Option | Fee |
 |---|---|
-| Classes near our centre | from ₹2,500 |
+| Classes near our centre | from ₹2,500 (10 classes) |
 | Doorstep, up to 2 km from Netaji Metro | ₹4,500 |
 | Doorstep, 2 to 3 km | ₹5,000 |
 | Doorstep, beyond 3 km | rises with distance, up to ₹8,000 |
@@ -37,7 +37,7 @@ The difference is the trainer's travel time, every class, both ways. Fifteen cla
 
 ## Ground classes: where they win
 
-**Cost.** Classes near our centre start from ₹2,500. That gap is real money, and the training is the same.
+**Cost.** Classes near our centre start from ₹2,500 for 10 classes. That gap is real money, and the training is the same.
 
 **A quiet place for the first week.** Classes 4 to 6 are about balance, and balance needs room. Some home lanes are perfect. Others have a parked car every ten feet, a tea stall at the corner and a rickshaw that won't move. Near our centre, we already know the calm stretches and the times they're calm.
 

@@ -74,7 +74,7 @@ export const sections: Section[] = [
       t2: line('Item 2', 'One-to-one classes'),
       t3: line('Item 3', 'Women-friendly trainers'),
       t4: line('Item 4', 'Doorstep within 10 km'),
-      t5: line('Item 5', 'From ₹2,500'),
+      t5: line('Item 5', 'From ₹2,500 for 10 classes'),
       t6: line('Item 6', 'Real Kolkata roads'),
     },
   },

@@ -1,6 +1,6 @@
 ---
 title: "Ladies Scooty Training in Kolkata: Patient, One-to-One Classes"
-description: "Scooty and bike training for women in Kolkata. Patient trainers, quiet practice roads, doorstep classes and no cycling needed. From ₹2,500."
+description: "Scooty and bike training for women in Kolkata. Patient trainers, quiet practice roads, doorstep classes and no cycling needed. From ₹2,500 for 10 classes."
 date: 2026-10-01
 category: Women
 image: /images/gallery-family-support.webp

@@ -247,7 +247,7 @@ export const womenPoints = [
   { title: 'Any age, any background', text: 'College students, working women, mothers and grandmothers.' },
 ];
 
-export const ticker = ['No cycling needed', 'One-to-one classes', 'Women-friendly trainers', 'Doorstep within 10 km', 'From ₹2,500', 'Real Kolkata roads'];
+export const ticker = ['No cycling needed', 'One-to-one classes', 'Women-friendly trainers', 'Doorstep within 10 km', 'From ₹2,500 for 10 classes', 'Real Kolkata roads'];
 
 // Doorstep fee by distance (km) from Netaji Metro / Kudghat.
 export const doorstep = {
@@ -341,7 +341,7 @@ export const moreFaqs = [
   },
   {
     q: 'What does a course cost?',
-    a: 'Courses start from ₹2,500. Doorstep training is priced by distance from Netaji Metro / Kudghat; you can check it with the fee calculator on the Doorstep page.',
+    a: 'Courses start from ₹2,500 for 10 classes. Doorstep training is priced by distance from Netaji Metro / Kudghat; you can check it with the fee calculator on the Doorstep page.',
   },
   {
     q: 'Which areas does doorstep training cover?',

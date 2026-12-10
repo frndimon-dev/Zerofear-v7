@@ -1,6 +1,6 @@
 ---
 title: "Bike Training in Kolkata: Learn Clutch, Gears & Road Riding"
-description: "Motorcycle training in Kolkata for beginners. Learn clutch, gears and road riding step by step, one-to-one, near Netaji Metro. From ₹2,500."
+description: "Motorcycle training in Kolkata for beginners. Learn clutch, gears and road riding step by step, one-to-one, near Netaji Metro. From ₹2,500 for 10 classes."
 date: 2026-10-16
 category: Bike
 image: /images/bike-royal-enfield.webp
@@ -36,4 +36,4 @@ Finishing the course means you can ride confidently in normal conditions. Every 
 
 ## Book
 
-Courses **start from ₹2,500**. Call or WhatsApp **79801 10273**, or [book online](/book).
+Courses **start from ₹2,500** for 10 classes. Call or WhatsApp **79801 10273**, or [book online](/book).

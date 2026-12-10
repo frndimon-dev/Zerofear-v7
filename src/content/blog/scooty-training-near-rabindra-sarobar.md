@@ -32,6 +32,6 @@ The lake area is within our **10 km doorstep training radius** from Netaji Metro
 
 - [Basic Scooty Training](/courses/basic-scooty-training): 15 classes, for complete beginners
 - [Advanced Scooty Training](/courses/advanced-scooty-training): 10 classes, for traffic confidence
-- Courses **start from ₹2,500**
+- Courses **start from ₹2,500** for 10 classes
 
 Call or WhatsApp **79801 10273** to book.

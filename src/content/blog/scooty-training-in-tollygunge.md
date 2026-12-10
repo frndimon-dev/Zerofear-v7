@@ -1,6 +1,6 @@
 ---
 title: "Scooty Training in Tollygunge: Learn to Ride Near Netaji Metro"
-description: "One-to-one scooty training in Tollygunge for complete beginners, even if you can't ride a cycle. Classes near Netaji Metro, from ₹2,500."
+description: "One-to-one scooty training in Tollygunge for complete beginners, even if you can't ride a cycle. Classes near Netaji Metro, from ₹2,500 for 10 classes."
 date: 2026-10-20
 category: Area
 image: /images/hero-trainer-guiding.webp
@@ -31,7 +31,7 @@ Tollygunge has a good mix of **quiet residential lanes** for early practice and 
 
 ## Fees
 
-Courses **start from ₹2,500**. If you would rather learn at home, our [doorstep training](/doorstep-training) covers areas within 10 km of Netaji Metro, including Kudghat, Bansdroni, Naktala, Garia and Behala.
+Courses **start from ₹2,500** for 10 classes. If you would rather learn at home, our [doorstep training](/doorstep-training) covers areas within 10 km of Netaji Metro, including Kudghat, Bansdroni, Naktala, Garia and Behala.
 
 ## Book your first class
 
