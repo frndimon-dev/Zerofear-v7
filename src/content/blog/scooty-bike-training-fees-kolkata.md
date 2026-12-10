@@ -13,14 +13,14 @@ keywords: [scooty training fees kolkata, bike training fees kolkata, two wheeler
 
 ## The short answer
 
-Every course at Zero Fear starts from **₹2,500**.
+Every course at Zero Fear starts from **₹2,500** for 10 classes.
 
 | Course | Classes | Fee |
 |---|---|---|
-| [Basic Scooty](/courses/basic-scooty-training) | 15, about 30 min each | from ₹2,500 |
-| [Advanced Scooty](/courses/advanced-scooty-training) | 10 | from ₹2,500 |
-| [Bike Training](/courses/bike-training) | 15 | from ₹2,500 |
-| [RTO Test Prep](/courses/rto-exam-preparation) | as many as you need | from ₹2,500 |
+| [Basic Scooty](/courses/basic-scooty-training) | 15, about 30 min each | from ₹2,500 (10 classes) |
+| [Advanced Scooty](/courses/advanced-scooty-training) | 10 | from ₹2,500 (10 classes) |
+| [Bike Training](/courses/bike-training) | 15 | from ₹2,500 (10 classes) |
+| [RTO Test Prep](/courses/rto-exam-preparation) | as many as you need | from ₹2,500 (10 classes) |
 
 **Basic Scooty** is for complete beginners, including people who can't ride a cycle. **Advanced** is for people who can ride but freeze in traffic. **Bike Training** covers geared motorcycles: clutch, gears and road riding. **RTO Test Prep** is for anyone with a learner's licence and a test date coming up.
 

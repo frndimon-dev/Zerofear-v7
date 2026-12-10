@@ -35,7 +35,7 @@ const { heading = true } = Astro.props;
               <p>{c.summary}</p>
               <div class="tile__meta">
                 <span>{c.classes}</span>
-                {c.price !== null && <strong>From {formatINR(c.price)}</strong>}
+                {c.price !== null && <strong>From {formatINR(c.price)} <small style="display:block;font-size:.75em;font-weight:500;opacity:.8">for 10 classes</small></strong>}
               </div>
             </div>
             <span class="tile__go" aria-hidden="true"><Icon name="arrow" /></span>

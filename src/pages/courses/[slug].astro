@@ -24,7 +24,7 @@ const courseSchema = {
 ---
 <Base
   title={`${course.name} in Kolkata | ${site.name}`}
-  description={`${course.summary} ${course.classes}. ${course.price !== null ? `From ${formatINR(course.price)}.` : ''} One-to-one training near Netaji Metro, Kolkata.`}
+  description={`${course.summary} ${course.classes}. ${course.price !== null ? `From ${formatINR(course.price)} for 10 classes.` : ''} One-to-one training near Netaji Metro, Kolkata.`}
 >
   <PageHero
     crumbs={[{ href: '/courses', label: 'Courses' }, { href: `/courses/${course.slug}`, label: course.name }]}
@@ -41,7 +41,7 @@ const courseSchema = {
     <div class="container">
       <ul class="facts__list">
         {course.facts.map((f) => <li><strong>{f.value}</strong><span>{f.label}</span></li>)}
-        {course.price !== null && <li class="facts__price"><strong>From {formatINR(course.price)}</strong><span>Course fee</span></li>}
+        {course.price !== null && <li class="facts__price"><strong>From {formatINR(course.price)}</strong><span>Course fee, for 10 classes</span></li>}
       </ul>
     </div>
   </section>
