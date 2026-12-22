@@ -424,6 +424,21 @@ export const offers: Offer[] = [
     poster: '/images/offers/zerofear-christmas-dec2026-720.jpg',
     posterAlt: 'Zero Fear Christmas Offer: flat ₹1000 off on scooty and bike training, ₹4000 now ₹3000, valid till 25th December',
   },
+  {
+    id: 'yearend-2026-12',
+    title: 'Year Ending Offer',
+    line: 'Flat ₹1000 off on scooty & bike training',
+    oldPrice: '₹4000',
+    newPrice: '₹3000',
+    save: '₹1000',
+    from: '2026-12-26',
+    to: '2026-12-31', // owner 22 Dec 2026: after the Christmas offer, Year Ending offer till 31 December
+    untilText: '31 December',
+    image: '/images/trainers-walk-alongside.webp',
+    imageAlt: 'Zero Fear trainers walking beside a learner on a scooty',
+    poster: '/images/offers/zerofear-yearend-dec2026-720.jpg',
+    posterAlt: 'Zero Fear Year Ending Offer: flat ₹1000 off on scooty and bike training, ₹4000 now ₹3000, valid till 31st December',
+  },
 ];
 // Kept for older imports: the first configured offer (the tab itself uses `offers`).
 export const offer: Offer | null = offers[0] ?? null;
